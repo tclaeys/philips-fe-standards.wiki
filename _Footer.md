@@ -1,2 +1,1 @@
-___
 &copy; Philips International 

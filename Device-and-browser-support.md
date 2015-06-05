@@ -2,8 +2,6 @@
 
 See a list of browsers and devices below.
 
-##Current
-
 ### Mobile
 Device                 | OS/Browser
 -----------------------|----

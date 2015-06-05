@@ -231,8 +231,6 @@ This style guide is created to enforce a consistent single person coding style f
 	- JSCS 
 		- [Philips Javascript Code Style profile](https://github.com/tclaeys/test/blob/master/quality-profiles/philips.jscsrc.json)
 		- Auto formatting in IDE or CLI is possible: https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8
-	- .EditorConfig
-		- TODO: add link to the Philips .EditorConfig file.
 
 ##Best practices
 
@@ -246,11 +244,11 @@ The **{} Mustache** templating _syntax_ is preferred. It's chosen for it's minim
 
 
 ##Resources
-https://github.com/airbnb/javascript
-https://github.com/rwaldron/idiomatic.js
-http://contribute.jquery.org/style-guide/js/
-https://mustache.github.io/mustache.5.html
-http://handlebarsjs.com/
+- https://github.com/airbnb/javascript
+- https://github.com/rwaldron/idiomatic.js
+- http://contribute.jquery.org/style-guide/js/
+- https://mustache.github.io/mustache.5.html
+- http://handlebarsjs.com/
 
 
 

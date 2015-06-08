@@ -224,12 +224,12 @@ This style guide is created to enforce a consistent single person coding style f
 
 - Code linters:
 	- Sonar (Mandatory)
-		- [Philips Sonar Javascript profile](../../blob/master/quality-profiles/sonar-philips-javascript-profile.xml).
+		- [Philips Sonar Javascript profile](../blob/master/quality-profiles/sonar-philips-javascript-profile.xml).
 	- JSHint
-		- [Philips JSHint profile](../../blob/master/quality-profiles/philips.jshintrc.json)   
+		- [Philips JSHint profile](../blob/master/quality-profiles/philips.jshintrc.json)   
 - Code style:
 	- JSCS 
-		- [Philips Javascript Code Style profile](../../blob/master/quality-profiles/philips.jscsrc.json)
+		- [Philips Javascript Code Style profile](../blob/master/quality-profiles/philips.jscsrc.json)
 		- Auto formatting in IDE or CLI is possible: https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8
 
 ##Best practices

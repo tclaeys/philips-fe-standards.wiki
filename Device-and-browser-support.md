@@ -5,15 +5,15 @@ See a list of browsers and devices below.
 ### Mobile
 Device                 | OS/Browser
 -----------------------|----
-iPhone 5 & 6 | iOS 7+, Safari
+iPhone 5 & 6 | iOS 8+, Safari
 Samsung Galaxy S3 | Android 4.1+, Google Chrome
 Nexus 4 | Android 4.2+, Google Chrome
 
 ### Tablet 
 Device                 | OS/Browser
 -----------------------| ---
-iPad 3 & 4 | iOS 7+, Safari
-iPad mini | iOS 7+, Safari
+iPad 3 & 4 | iOS 8+, Safari
+iPad mini | iOS 8+, Safari
 Nexus 7 | Android 4.1+, Google Chrome
 
 ### Desktop

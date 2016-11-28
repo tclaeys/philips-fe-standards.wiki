@@ -20,7 +20,8 @@ Nexus 7 | Android 4.1+, Google Chrome
 
 Browser                | OS
 -----------------------| ---
-Internet Explorer 10+  | Windows XP / Vista / 7 / 8
-Firefox (latest stable)| Windows XP / Vista / 7 / 8, OS 10.6+
-Chrome (latest stable) | Windows XP / Vista / 7 / 8, OS 10.6+
+Internet Explorer 11   | Windows 7 / 8
+Microsoft Edge         | Windows 10
+Firefox (latest stable)| Windows 7 / 8 / 10 , OS 10.6+
+Chrome (latest stable) | Windows 7 / 8 / 10, OS 10.6+
 Safari (latest stable) | OS 10.6+

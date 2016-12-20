@@ -19,19 +19,15 @@ Responsive design techniques should be employed to ensure that we build a flexib
 
 Images needs to be fluid and adaptive. For each break point an optimized resolution of the image needs to be delivered. This will increase performance, as lower resolution images can be delivered to for example mobile devices.
 
-Until all mayor browsers are supporting the HTML5 native`<picture>` and `srcset` elements, it's recommended to use Picturefill (v1) as solution to implement responsive images. Picturefill is a clientside solution, meaning that the correct image will be loaded via JavaScript based on media queries. No server side Device Capability detection is required for this approach. 
+As of 2016, browser support for the **picture** element is wide enough to use it in production, no longer requiring a solution like Picturefill. For the few browsers that do not support the picture element, the fallback image in the img tag will be loaded.
 
-	<span data-picture data-alt="A giant stone face at The Bayon temple in Angkor Thom, Cambodia">
-	    <span data-src="small.jpg"></span>
-	    <span data-src="medium.jpg"     data-media="(min-width: 400px)"></span>
-	    <span data-src="large.jpg"      data-media="(min-width: 800px)"></span>
-	    <span data-src="extralarge.jpg" data-media="(min-width: 1000px)"></span>
-	
-	    <!-- Fallback content for non-JS browsers. Same img src as the initial, unqualified source element. -->
-	    <noscript>
-	        <img src="small.jpg" alt="A giant stone face at The Bayon temple in Angkor Thom, Cambodia">
-	    </noscript>
-	</span>
+    <picture data-picture>  
+        <source srcset="/path/lumify-desktop-l.jpg" media="(min-width: 961px)">
+        <source srcset="/path/lumify-desktop-m.jpg" media="(min-width: 701px)">
+        <source srcset="/path/lumify-mobile-s.jpg" media="(min-width: 451px)">
+        <source srcset="/path/lumify-mobile-xs.jpg" media="">
+        <img src="/path/lumify-desktop-l.jpg" alt="Lumify: App-based ultrasound" title="">
+    </picture>
 
 
 ##Feature detection

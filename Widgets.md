@@ -35,7 +35,7 @@ Follow the listed guidelines to avoid script conflicts:
 ##Security
 Follow the listed guidelines to minimize security risks:
 
-- Make sure the code is SSL proof. Tip: Use protocol-less requests (//[your uri]).
+- Make sure the code is SSL proof. If the resource you load is available on HTTPS, always load it over HTTPS, even from your HTTP website.If not available over HTTPS, load the resource via protocol-relative URLs (//).
 - Prevent XSS (Cross site scripting) leaks. See OWASP for more information: https://www.owasp.org/index.php/XSS_%28Cross_Site_Scripting%29_Prevention_Cheat_Sheet
 
 ##Performance

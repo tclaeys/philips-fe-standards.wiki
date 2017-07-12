@@ -1,8 +1,8 @@
-#Performance
+# Performance
 
 Webpages are getting more complex due to responsive webdesign, providing end-users a rich experience,  device/resolution agnostic, from a single code base. Therefore it's key to take performance into account directly from the start of a project, at the creative/design phase.
 
-##Baseline
+## Baseline
 The baseline values are based on:
 - First visit (un-cached)
 - Real end user measurements (median)
@@ -15,10 +15,10 @@ page-load   | `<6`      | The time (in seconds) it takes the page to load comple
 page-speed  | `>85`     | Page speed **desktop** analysis result number for good performance.
 
 
-##Best practices
+## Best practices
 - Optimize your page for rendering and interactive state of content above-the-fold.
 - Apply [14 rules for faster loading websites](http://stevesouders.com/hpws/rules.php).
 
-##Tools
+## Tools
 - [Webpagetest](http://www.webpagetest.org/)
 - [Page speed](https://developers.google.com/speed/pagespeed/)

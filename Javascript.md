@@ -1,10 +1,10 @@
-#Javascript
+# Javascript
 
-##ES5 Style guide
+## ES5 Style guide
 
 This style guide is created to enforce a consistent single person coding style for Javascript in a project. **New projects** should adhere to this style unless the project demands a different style due to vendor / framework related code. Key is always to be consistent with the style of the project code.
 
-###Naming conventions
+### Naming conventions
 
 - Use **camelCase** when naming objects, functions, and instances.
 
@@ -23,11 +23,11 @@ This style guide is created to enforce a consistent single person coding style f
 		var CONSTANT = 'static';
 		var MY_CONSTANT = 'static';
 
-###White space
+### White space
 
  - Use indents set to **4 spaces**.
 
-###Strings
+### Strings
 
 - Use **single quotes**. Double quotes are only allowed inside single quotes.
 - Use string concatenation or Array#join for multi line strings. 
@@ -49,10 +49,10 @@ This style guide is created to enforce a consistent single person coding style f
 					'third line',
 					].join(',');
 
-###Semicolons
+### Semicolons
 - Use semicolons for termination.
 
-###Comma's
+### Comma's
 - **No leading** comma's.
 	
 		// bad
@@ -77,7 +77,7 @@ This style guide is created to enforce a consistent single person coding style f
 		};
 
 
-###Variables
+### Variables
 - Use a `var` to declare a variable. **Warning**: unassigned variables will become global variables.
 - Use a single `var` for a long list of declarations of variables for better readability.
 
@@ -95,7 +95,7 @@ This style guide is created to enforce a consistent single person coding style f
 - Variables must be placed on top of their scope to avoid hoisting issues.
 - Avoid unused variables.
 
-###Objects
+### Objects
 - Use dot notation instead of brackets.
 
 		// bad
@@ -104,7 +104,7 @@ This style guide is created to enforce a consistent single person coding style f
 		// good
 		var result = foo.bar;
 
-###Blocks
+### Blocks
 
 - Use **braces** for all blocks. The opening brace starts at the same line.
 	
@@ -232,7 +232,7 @@ This style guide is created to enforce a consistent single person coding style f
 		- [Philips Javascript Code Style profile](../blob/master/quality-profiles/philips.jscsrc.json)
 		- Auto formatting in IDE or CLI is possible: https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8
 
-##Best practices
+## Best practices
 
 ### Global variables
 Avoid polluting the global scope using global variables. A project may use global variables to expose public functionality, but should be limited to a minimum.

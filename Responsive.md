@@ -1,8 +1,8 @@
-#Responsive
+#Responsive#
 
 Responsive design techniques should be employed to ensure that we build a flexible experience that looks good at all reasonable viewport sizes.
 
-##Mobile first
+##Mobile first##
 - Make sure your pages are mobile-friendly and touch zooming is enabled, by using the following tag in the head:
 
 		<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,12 +10,12 @@ Responsive design techniques should be employed to ensure that we build a flexib
 - Design for mobile first, and organize your UI code accordingly.
 - Only load the relevant resources that are required for the rendering the page within the (visible) view port.  Use lazy-load techniques sparingly.
 
-##Layout
+##Layout##
 - By default use fluid styles and add break point specific styles when layout changes significantly. [See Philips specific breakpoints]().
 
 - Consider using a responsive CSS grid system, that eases handling of fluid and/or break-point specific layouts. [See Philips specific CSS grid system]().
 
-##Responsive images
+##Responsive images##
 
 Images needs to be fluid and adaptive. For each break point an optimized resolution of the image needs to be delivered. This will increase performance, as lower resolution images can be delivered to for example mobile devices.
 
@@ -30,7 +30,7 @@ As of 2016, browser support for the **picture** element is wide enough to use it
     </picture>
 
 
-##Feature detection
+##Feature detection##
 - Use feature detection over using browser sniffing techniques. [Modernizr](http://modernizr.com/) is the preferred plugin that allows detecion using Javascript and CSS hooks.
 - Use CSS conditional classes techniques in order to support old IE versions.
 

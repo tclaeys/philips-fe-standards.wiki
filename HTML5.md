@@ -1,4 +1,4 @@
-#HTML5
+# HTML5
 
 - Use HTML5 doctype.
 
@@ -25,8 +25,8 @@
 - Add structure to your content using microdata markup. Use preferred [schema.org vocabulary](http://www.schema.org). 
 - Use only those parts of HTML5 that are unobtrusive and have fall backs. [See: Feature detection](Responsive#feature-detection)
 
-##Tools
+## Tools
 - [HTML validator](https://validator.w3.org/)
 
-##Resources
+## Resources
 - http://diveintohtml5.info/

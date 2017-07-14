@@ -1,4 +1,4 @@
-#Widgets
+# Widgets
 
 When creating an UI (widget) solution for integration at a wide scale of websites, be aware that you don't own the page: 
 
@@ -7,13 +7,13 @@ When creating an UI (widget) solution for integration at a wide scale of website
 
 For each section below guidelines are defined that should be adhered to, in order to **minimize the page impact**.
 
-##CSS 
+## CSS 
 Follow the listed guidelines to avoid style conflicts:
 
 - Do not define or override global CSS (selector) styles.
 - Encapsulate all CSS styles to avoid style conflicts with hosting page.
 
-##JS
+## JS
 Follow the listed guidelines to avoid script conflicts:
 
 - Don't pollute the Javascript global scope:
@@ -32,13 +32,13 @@ Follow the listed guidelines to avoid script conflicts:
 	- jQuery sample: only use the $ shorthand, as a variable reference (from global jQuery object) in your scoped code.
 - Program your code defensively. Especially the initialization/bootstrap part of your widget is important. Take into account that your Javascript file may be loaded more than once during page life time.
 
-##Security
+## Security
 Follow the listed guidelines to minimize security risks:
 
 - Make sure the code is SSL proof. If the resource you load is available on HTTPS, always load it over HTTPS, even from your HTTP website.If not available over HTTPS, load the resource via protocol-relative URLs (//).
 - Prevent XSS (Cross site scripting) leaks. See OWASP for more information: https://www.owasp.org/index.php/XSS_%28Cross_Site_Scripting%29_Prevention_Cheat_Sheet
 
-##Performance
+## Performance
 Follow the listed guidelines to avoid performance issues.
 
 - Make sure the code can be loaded asynchronously, on demand.
